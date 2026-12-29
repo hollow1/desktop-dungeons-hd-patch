@@ -22,6 +22,12 @@ More samples — the monsters of the first enemy sheet, and the class portraits 
 
 ![Human class portraits: stretched vanilla, vanilla pixels, HD](media/closeup-classes.png)
 
+## In the game
+
+A dungeon at 2560×1440 with the patch — ice tiles, two monsters, the hero and the Menu panel:
+
+![A dungeon at 2560×1440 with the patch: ice tiles, two monsters, the hero and the Menu panel](media/ingame-dungeon.png)
+
 ## Text at 1:1 pixels
 
 The Menu panel buttons and the title logo — vanilla above, HD patch below, at exact 1:1 pixels:
