@@ -4,8 +4,8 @@ Desktop Dungeons HD - how to install
 An unofficial patch for Desktop Dungeons: Enhanced Edition (Steam,
 Windows). It makes the game render at your monitor's native resolution
 and replaces its art with x4 upscaled textures - everything except
-the app icons, the start-up splash images and the loading screen,
-which are left at their original size. It replaces exactly two files
+the app icons and the start-up splash images, which are left at
+their original size. It replaces exactly two files
 in your game folder:
 
     DesktopDungeons_Data/Managed/Assembly-CSharp.dll

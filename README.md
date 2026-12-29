@@ -1,8 +1,8 @@
 # Desktop Dungeons HD
 
-An unofficial patch for **Desktop Dungeons: Enhanced Edition** (Steam, Windows) that makes the game render at your monitor's native resolution and replaces its art with ×4 upscaled textures — everything except the app icons, the start-up splash images and the loading screen, which are left at their original size.
+An unofficial patch for **Desktop Dungeons: Enhanced Edition** (Steam, Windows) that makes the game render at your monitor's native resolution and replaces its art with ×4 upscaled textures — everything except the app icons and the start-up splash images, which are left at their original size.
 
-Vanilla Desktop Dungeons draws its whole world into an 800×600 frame and stretches that frame to fill your screen. This patch makes the game render directly at the native resolution of the window or screen, and swaps all 467 textures — the game art and the bitmap fonts alike — for ×4 versions made with the AI upscaling model 4x-UltraSharp. Layout and gameplay are unchanged — the same game, drawn sharply.
+Vanilla Desktop Dungeons draws its whole world into an 800×600 frame and stretches that frame to fill your screen. This patch makes the game render directly at the native resolution of the window or screen, and swaps all 468 textures — the game art and the bitmap fonts alike — for ×4 versions made with the AI upscaling model 4x-UltraSharp. Layout and gameplay are unchanged — the same game, drawn sharply.
 
 ## Texture close-ups
 
@@ -72,7 +72,7 @@ If Steam ever puts the original files back (after a game update or a file check)
 
 - The game renders at the native resolution of the window or screen instead of stretching its 800×600 frame — in fractional-scale windows and in fullscreen, the scene is drawn at the screen's own resolution.
 - A **"Size: …"** button in the Menu panel cycles through all window sizes that fit on your monitor; the largest one is marked `Max: …`. The choice is remembered and survives switching to fullscreen and back.
-- All 467 textures — the game art and the bitmap fonts alike — are replaced with ×4 versions made with the AI upscaling model 4x-UltraSharp (by Kim2091), stored with mipmaps and trilinear filtering, so sprites shown smaller than their textures stay smooth instead of turning into noise. The app icons, the start-up splash images and the loading screen are left at their original size.
+- All 468 textures — the game art and the bitmap fonts alike — are replaced with ×4 versions made with the AI upscaling model 4x-UltraSharp (by Kim2091), stored with mipmaps and trilinear filtering, so sprites shown smaller than their textures stay smooth instead of turning into noise. The app icons and the start-up splash images are left at their original size.
 - Layout and gameplay are unchanged.
 
 ## Settings
