@@ -38,7 +38,7 @@ The Menu panel buttons and the title logo — vanilla above, HD patch below, at 
 
 ## Requirements
 
-- Your own copy of **Desktop Dungeons: Enhanced Edition** on Steam (Windows). The archive holds only the two patched game files.
+- Your own copy of **Desktop Dungeons: Enhanced Edition** on Steam (Windows). The archive holds only the three patched game files.
 - The exact game build the patch was made and tested with: the original `DesktopDungeons_Data/Managed/Assembly-CSharp.dll` is **3,478,016 bytes** with SHA-256 `f26a827dba236575d5539c9bd2563275f310dcec93aa540b187e01296c88de0b` (the Steam build of December 2026, Unity 4.6.4f1). With another build of the game the patch may not work.
 - About 1 GB of additional free disk space: the texture file grows from 337 MB to 975 MB.
 
@@ -52,10 +52,11 @@ Get-FileHash "DesktopDungeons_Data\Managed\Assembly-CSharp.dll" -Algorithm SHA25
 
 Two steps:
 
-1. **Back up.** Copy the whole game folder somewhere safe — or at least the two files this patch replaces:
+1. **Back up.** Copy the whole game folder somewhere safe — or at least the three files this patch replaces:
    - `DesktopDungeons_Data/Managed/Assembly-CSharp.dll`
    - `DesktopDungeons_Data/resources.assets`
-2. **Extract.** Close the game if it is running. Download `DesktopDungeonsHD-v1.0.zip` from the [Releases](releases) page and extract it into the game folder — the one that contains `DesktopDungeons.exe` — overwriting those two files. To find the folder in Steam: *Library → right-click Desktop Dungeons → Manage → Browse local files*. When extracting, choose the game folder itself as the destination — with Explorer's *Extract All…*, replace the suggested subfolder `DesktopDungeonsHD-v1.0` with the game folder, so that the archive's `DesktopDungeons_Data` merges with the existing one. Then start the game as usual.
+   - `DesktopDungeons_Data/sharedassets0.assets`
+2. **Extract.** Close the game if it is running. Download `DesktopDungeonsHD-v1.0.zip` from the [Releases](releases) page and extract it into the game folder — the one that contains `DesktopDungeons.exe` — overwriting those three files. To find the folder in Steam: *Library → right-click Desktop Dungeons → Manage → Browse local files*. When extracting, choose the game folder itself as the destination — with Explorer's *Extract All…*, replace the suggested subfolder `DesktopDungeonsHD-v1.0` with the game folder, so that the archive's `DesktopDungeons_Data` merges with the existing one. Then start the game as usual.
 
 Downloading the archive may trigger a warning — a browser's "not commonly downloaded" prompt, Windows SmartScreen, or an antivirus flag. That is expected for a mod: the files are unsigned because they are modified game files. The archive's SHA-256 is given on the Releases page, so you can check that your copy is intact.
 
@@ -65,14 +66,14 @@ If Steam ever puts the original files back (after a game update or a file check)
 
 ## Uninstall
 
-- Copy the two backed-up files back into place, **or**
+- Copy the three backed-up files back into place, **or**
 - let Steam repair the installation: *right-click the game → Properties → Installed Files → Verify integrity of game files*.
 
 ## What changed
 
 - The game renders at the native resolution of the window or screen instead of stretching its 800×600 frame — in fractional-scale windows and in fullscreen, the scene is drawn at the screen's own resolution.
 - A **"Size: …"** button in the Menu panel cycles through all window sizes that fit on your monitor; the largest one is marked `Max: …`. The choice is remembered and survives switching to fullscreen and back.
-- All 468 textures — the game art and the bitmap fonts alike — are replaced with ×4 versions made with the AI upscaling model 4x-UltraSharp (by Kim2091), stored with mipmaps and trilinear filtering, so sprites shown smaller than their textures stay smooth instead of turning into noise. The app icons and the start-up splash images are left at their original size.
+- All 468 textures — the game art and the bitmap fonts alike — are replaced with ×4 versions made with the AI upscaling model 4x-UltraSharp (by Kim2091), stored with mipmaps and trilinear filtering, so sprites shown smaller than their textures stay smooth instead of turning into noise. That includes the main menu — the room in the background and its "Enhanced Edition" logo — and the loading screen. The app icons and the studio's splash logos are left at their original size.
 - Layout and gameplay are unchanged.
 
 ## Settings
@@ -93,4 +94,4 @@ If Steam ever puts the original files back (after a game update or a file check)
 ## Credits and disclaimer
 
 - Texture upscaling uses **4x-UltraSharp** by **Kim2091** — thank you for a model that sharpens the art without redrawing it.
-- This is an unofficial fan patch. It is not affiliated with, endorsed by, or connected to the makers of Desktop Dungeons. Desktop Dungeons and all of its art belong to their owners. You need your own copy of the game; this project only distributes the two patched game files.
+- This is an unofficial fan patch. It is not affiliated with, endorsed by, or connected to the makers of Desktop Dungeons. Desktop Dungeons and all of its art belong to their owners. You need your own copy of the game; this project only distributes the three patched game files.
