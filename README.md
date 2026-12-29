@@ -51,7 +51,7 @@ Two steps:
    - `DesktopDungeons_Data/resources.assets`
 2. **Extract.** Close the game if it is running. Download `DesktopDungeonsHD-v1.0.zip` from the [Releases](releases) page and extract it into the game folder — the one that contains `DesktopDungeons.exe` — overwriting those two files. To find the folder in Steam: *Library → right-click Desktop Dungeons → Manage → Browse local files*. When extracting, choose the game folder itself as the destination — with Explorer's *Extract All…*, replace the suggested subfolder `DesktopDungeonsHD-v1.0` with the game folder, so that the archive's `DesktopDungeons_Data` merges with the existing one. Then start the game as usual.
 
-Downloading the archive may trigger a warning — a browser's "not commonly downloaded" prompt, Windows SmartScreen, or an antivirus flag. That is expected for a mod: the files are unsigned because they are modified game files. The archive's SHA-256 is given on the Release page, so you can check that your copy is intact.
+Downloading the archive may trigger a warning — a browser's "not commonly downloaded" prompt, Windows SmartScreen, or an antivirus flag. That is expected for a mod: the files are unsigned because they are modified game files. The archive's SHA-256 is given on the Releases page, so you can check that your copy is intact.
 
 The short version of these steps is in `INSTALL.txt`, which is also inside the archive.
 
