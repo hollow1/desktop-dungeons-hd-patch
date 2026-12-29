@@ -46,16 +46,16 @@ The tiles flipping between vanilla and HD:
 
 ![Dark forest tiles blinking between vanilla and HD](media/texture-blink-tiles.gif)
 
-More samples — class portraits from the human class sheet, and a painted kingdom landscape of forest, grass and river:
+More samples — the monsters of the first enemy sheet, and the class portraits of the human class sheet:
+
+![Monster sheet: stretched vanilla, vanilla pixels, HD](media/closeup-monsters.png)
 
 ![Human class portraits: stretched vanilla, vanilla pixels, HD](media/closeup-classes.png)
 
-![Kingdom landscape: stretched vanilla, vanilla pixels, HD](media/closeup-kingdom.png)
-
 ## Requirements
 
-- Your own copy of **Desktop Dungeons: Enhanced Edition** on Steam (Windows). This patch is a replacement for two game files; it does not include the game.
-- The exact game build the patch was made and tested with: the original `DesktopDungeons_Data/Managed/Assembly-CSharp.dll` is **3,478,016 bytes** with SHA-256 `f26a827dba236575d5539c9bd2563275f310dcec93aa540b187e01296c88de0b` (Unity 4.6.4f1, December 2026). With another build of the game the patch may not work.
+- Your own copy of **Desktop Dungeons: Enhanced Edition** on Steam (Windows). The archive holds only the two patched game files.
+- The exact game build the patch was made and tested with: the original `DesktopDungeons_Data/Managed/Assembly-CSharp.dll` is **3,478,016 bytes** with SHA-256 `f26a827dba236575d5539c9bd2563275f310dcec93aa540b187e01296c88de0b` (the Steam build of December 2026, Unity 4.6.4f1). With another build of the game the patch may not work.
 - About 1 GB of additional free disk space: the texture file grows from 337 MB to 975 MB.
 
 To check your build in PowerShell, run this in the game folder:
@@ -74,6 +74,8 @@ Two steps:
 2. **Extract.** Download `DesktopDungeonsHD-v1.0.zip` from the [Releases](releases) page and extract it into the game folder — the one that contains `DesktopDungeons.exe` — overwriting those two files. To find the folder in Steam: *Library → right-click Desktop Dungeons → Manage → Browse local files*. Then start the game as usual.
 
 The short version of these steps is in `INSTALL.txt`, which is also inside the archive.
+
+If Steam ever puts the original files back (after a game update or a file check), simply extract the archive again.
 
 ## Uninstall
 
