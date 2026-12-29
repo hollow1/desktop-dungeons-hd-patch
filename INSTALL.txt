@@ -2,7 +2,11 @@ Desktop Dungeons HD - how to install
 ====================================
 
 An unofficial patch for Desktop Dungeons: Enhanced Edition (Steam,
-Windows). It replaces exactly two files in your game folder:
+Windows). It makes the game render at your monitor's native resolution
+and replaces its art with x4 upscaled textures - everything except
+the app icons, the start-up splash images and the loading screen,
+which are left at their original size. It replaces exactly two files
+in your game folder:
 
     DesktopDungeons_Data/Managed/Assembly-CSharp.dll
     DesktopDungeons_Data/resources.assets
@@ -22,8 +26,12 @@ Install
    The game folder is the one that contains DesktopDungeons.exe. In Steam:
    Library -> right-click Desktop Dungeons -> Manage -> Browse local files.
 
-2. Extract. Extract this archive into that game folder, overwriting the
-   two files. Start the game as usual.
+2. Extract. Close the game if it is running. Extract this archive into
+   that game folder, overwriting the two files: choose the game folder
+   itself as the destination. With Explorer's "Extract All..." the
+   suggested path is a new subfolder named DesktopDungeonsHD-v1.0;
+   replace it with the game folder, so that DesktopDungeons_Data merges
+   with the existing one. Start the game as usual.
 
 Uninstall
 ---------

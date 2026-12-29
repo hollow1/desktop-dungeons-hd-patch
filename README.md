@@ -1,8 +1,8 @@
 # Desktop Dungeons HD
 
-An unofficial patch for **Desktop Dungeons: Enhanced Edition** (Steam, Windows) that makes the game render at your monitor's native resolution and replaces all of its art with ×4 upscaled textures.
+An unofficial patch for **Desktop Dungeons: Enhanced Edition** (Steam, Windows) that makes the game render at your monitor's native resolution and replaces its art with ×4 upscaled textures — everything except the app icons, the start-up splash images and the loading screen, which are left at their original size.
 
-Vanilla Desktop Dungeons draws its whole world into an 800×600 frame and stretches that frame to fill your screen. This patch makes the game render directly at the native resolution of the window or screen, and swaps all 467 game textures and the bitmap fonts for ×4 versions made with the AI upscaling model 4x-UltraSharp. Layout and gameplay are unchanged — the same game, drawn sharply.
+Vanilla Desktop Dungeons draws its whole world into an 800×600 frame and stretches that frame to fill your screen. This patch makes the game render directly at the native resolution of the window or screen, and swaps all 467 textures — the game art and the bitmap fonts alike — for ×4 versions made with the AI upscaling model 4x-UltraSharp. Layout and gameplay are unchanged — the same game, drawn sharply.
 
 ![The main menu: vanilla on the left half, HD patch on the right half](media/menu-split.png)
 
@@ -71,7 +71,9 @@ Two steps:
 1. **Back up.** Copy the whole game folder somewhere safe — or at least the two files this patch replaces:
    - `DesktopDungeons_Data/Managed/Assembly-CSharp.dll`
    - `DesktopDungeons_Data/resources.assets`
-2. **Extract.** Download `DesktopDungeonsHD-v1.0.zip` from the [Releases](releases) page and extract it into the game folder — the one that contains `DesktopDungeons.exe` — overwriting those two files. To find the folder in Steam: *Library → right-click Desktop Dungeons → Manage → Browse local files*. Then start the game as usual.
+2. **Extract.** Close the game if it is running. Download `DesktopDungeonsHD-v1.0.zip` from the [Releases](releases) page and extract it into the game folder — the one that contains `DesktopDungeons.exe` — overwriting those two files. To find the folder in Steam: *Library → right-click Desktop Dungeons → Manage → Browse local files*. When extracting, choose the game folder itself as the destination — with Explorer's *Extract All…*, replace the suggested subfolder `DesktopDungeonsHD-v1.0` with the game folder, so that the archive's `DesktopDungeons_Data` merges with the existing one. Then start the game as usual.
+
+Downloading the archive may trigger a warning — a browser's "not commonly downloaded" prompt, Windows SmartScreen, or an antivirus flag. That is expected for a mod: the files are unsigned because they are modified game files. The archive's SHA-256 is given on the Release page, so you can check that your copy is intact.
 
 The short version of these steps is in `INSTALL.txt`, which is also inside the archive.
 
@@ -86,7 +88,7 @@ If Steam ever puts the original files back (after a game update or a file check)
 
 - The game renders at the native resolution of the window or screen instead of stretching its 800×600 frame — in fractional-scale windows and in fullscreen, the scene is drawn at the screen's own resolution.
 - A **"Size: …"** button in the Menu panel cycles through all window sizes that fit on your monitor; the largest one is marked `Max: …`. The choice is remembered and survives switching to fullscreen and back.
-- All 467 game textures and the bitmap fonts are replaced with ×4 versions made with the AI upscaling model 4x-UltraSharp (by Kim2091), stored with mipmaps and trilinear filtering, so sprites shown smaller than their textures stay smooth instead of turning into noise.
+- All 467 textures — the game art and the bitmap fonts alike — are replaced with ×4 versions made with the AI upscaling model 4x-UltraSharp (by Kim2091), stored with mipmaps and trilinear filtering, so sprites shown smaller than their textures stay smooth instead of turning into noise. The app icons, the start-up splash images and the loading screen are left at their original size.
 - Layout and gameplay are unchanged.
 
 ## Settings
@@ -99,9 +101,10 @@ If Steam ever puts the original files back (after a game update or a file check)
 
 - Custom texture packs (the `customTexture` folder) do not work in the patched game — a custom picture would be loaded at its original size while sprite coordinates are computed for the ×4 texture, so it would be sliced wrongly. Keep the option off.
 - The game needs more memory: the texture file grew from 337 MB to 975 MB, and the heaviest scenes use noticeably more memory than before.
+- After two tutorial events the tutorial arrow itself gets smooth (Bilinear) filtering — the game's own old code does that, and it still looks right.
 - Along the edges of sprites the picture is trimmed by half an old pixel wherever sprites are smoothed; the trim keeps dark seams out of smoothed edges.
 - After changing the window size or the filter inside the game, text with a shadow or an outline may keep its old scale until its panel is rebuilt.
-- Saves and settings are shared with the unpatched game — the patch uses the same save files and the same settings.
+- Saves and settings are shared with the unpatched game — the patch uses the same save files and the same settings, except the window size, which the patch stores separately.
 
 ## Credits and disclaimer
 
