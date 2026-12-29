@@ -4,28 +4,6 @@ An unofficial patch for **Desktop Dungeons: Enhanced Edition** (Steam, Windows) 
 
 Vanilla Desktop Dungeons draws its whole world into an 800×600 frame and stretches that frame to fill your screen. This patch makes the game render directly at the native resolution of the window or screen, and swaps all 467 textures — the game art and the bitmap fonts alike — for ×4 versions made with the AI upscaling model 4x-UltraSharp. Layout and gameplay are unchanged — the same game, drawn sharply.
 
-![The main menu: vanilla on the left half, HD patch on the right half](media/menu-split.png)
-
-The same menu, alternating between vanilla and the patch:
-
-![The full menu blinking between vanilla and HD](media/blink.gif)
-
-A divider sweeping across the same menu — vanilla on its left, HD patch on its right:
-
-![A slider with vanilla on the left of the divider and HD on the right](media/slider.gif)
-
-## Close-ups at 1:1 pixels
-
-The lower Menu panel buttons, then the title logo — vanilla above, HD patch below, at exact 1:1 pixels:
-
-![Menu buttons at 1:1: vanilla above, HD below](media/zoom-text.png)
-
-![The title logo at 1:1: vanilla above, HD below](media/zoom-logo.png)
-
-The logo, alternating between the two renders:
-
-![The title logo blinking between vanilla and HD at 1:1](media/zoom-blink.gif)
-
 ## Texture close-ups
 
 The fragments below are cut straight from the files this patch ships. Each row shows the same fragment three ways: how vanilla looks on a 1440p screen (stretched), what the vanilla pixels actually are (×4, nearest), and what the patch ships (×4, AI-upscaled).
@@ -34,17 +12,9 @@ The gorgon — a monster portrait as it glares at you from a fight:
 
 ![Gorgon portrait: stretched vanilla, vanilla pixels, HD](media/closeup-gorgon.png)
 
-The same portrait flipping between the stretched vanilla and the HD version:
-
-![Gorgon portrait blinking between vanilla and HD](media/texture-blink-gorgon.gif)
-
 Grass and tree stumps from the dark forest tileset — the ground you spend the whole game staring at:
 
 ![Dark forest tiles: stretched vanilla, vanilla pixels, HD](media/closeup-tiles.png)
-
-The tiles flipping between vanilla and HD:
-
-![Dark forest tiles blinking between vanilla and HD](media/texture-blink-tiles.gif)
 
 More samples — the monsters of the first enemy sheet, and the class portraits of the human class sheet:
 
