@@ -22,6 +22,14 @@ More samples — the monsters of the first enemy sheet, and the class portraits 
 
 ![Human class portraits: stretched vanilla, vanilla pixels, HD](media/closeup-classes.png)
 
+## Text at 1:1 pixels
+
+The Menu panel buttons and the title logo — vanilla above, HD patch below, at exact 1:1 pixels:
+
+![Menu buttons at 1:1: vanilla above, HD below](media/zoom-text.png)
+
+![The title logo at 1:1: vanilla above, HD below](media/zoom-logo.png)
+
 ## Requirements
 
 - Your own copy of **Desktop Dungeons: Enhanced Edition** on Steam (Windows). The archive holds only the two patched game files.
